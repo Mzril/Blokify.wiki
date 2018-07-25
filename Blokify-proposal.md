@@ -26,6 +26,7 @@ The app consists of a canvas element (game board), a background, and some button
 This project will be implemented with the following technologies:
 
 - `JavaScript` for game logic.
+- 'React' for DOMmanipulation.
 - `navigator.getUserMedia` for webcam access and mapping that to an onscreen canvas element.
 - `webpack` to bundle js files.
 
